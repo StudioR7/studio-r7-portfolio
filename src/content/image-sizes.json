@@ -445,31 +445,31 @@
   },
   "studio-r7/live-home": {
     "width": 1440,
-    "height": 900
+    "height": 4500
   },
   "studio-r7/live-home-full": {
     "width": 1440,
     "height": 9000
   },
   "studio-r7/live-home-phone": {
-    "width": 780,
-    "height": 1688
+    "width": 600,
+    "height": 1298
   },
   "studio-r7/live-home-th-phone": {
-    "width": 780,
-    "height": 1688
+    "width": 600,
+    "height": 1298
   },
   "studio-r7/live-pricing": {
     "width": 1440,
-    "height": 900
+    "height": 5400
   },
   "studio-r7/live-pricing-full": {
     "width": 1440,
     "height": 8696
   },
   "studio-r7/live-pricing-phone": {
-    "width": 780,
-    "height": 1688
+    "width": 600,
+    "height": 1298
   },
   "studio-r7/live-platform": {
     "width": 1440,
@@ -488,8 +488,8 @@
     "height": 900
   },
   "studio-r7/live-demos-phone": {
-    "width": 780,
-    "height": 1688
+    "width": 600,
+    "height": 1298
   },
   "studio-r7/live-invoice": {
     "width": 1440,
@@ -1098,5 +1098,113 @@
   "paitor/live-dealers": {
     "width": 1440,
     "height": 900
+  },
+  "studio-r7/flow-desktop-en": {
+    "width": 1440,
+    "height": 14400
+  },
+  "studio-r7/flow-phone-en": {
+    "width": 600,
+    "height": 15542
+  },
+  "studio-r7/flow-phone-th": {
+    "width": 600,
+    "height": 15542
+  },
+  "studio-r7/flow-hero-phone-th": {
+    "width": 600,
+    "height": 1298
+  },
+  "studio-r7/flow-scroll-en-poster": {
+    "width": 1280,
+    "height": 800
+  },
+  "studio-r7/flow-scroll-phone-th-poster": {
+    "width": 390,
+    "height": 844
+  },
+  "studio-r7/industry-spa-en": {
+    "width": 1440,
+    "height": 9000
+  },
+  "studio-r7/site-upright": {
+    "width": 1440,
+    "height": 900
+  },
+  "studio-r7/motion-heroexit": {
+    "width": 1280,
+    "height": 800
+  },
+  "studio-r7/motion-river": {
+    "width": 1280,
+    "height": 758
+  },
+  "studio-r7/motion-ring": {
+    "width": 1280,
+    "height": 894
+  },
+  "studio-r7/motion-shuffle": {
+    "width": 1280,
+    "height": 834
+  },
+  "studio-r7/motion-spot": {
+    "width": 1280,
+    "height": 747
+  },
+  "studio-r7/motion-depth": {
+    "width": 678,
+    "height": 532
+  },
+  "studio-r7/motion-glass": {
+    "width": 1280,
+    "height": 320
+  },
+  "studio-r7/motion-portal": {
+    "width": 1280,
+    "height": 721
+  },
+  "studio-r7/module-hero": {
+    "width": 1280,
+    "height": 800
+  },
+  "studio-r7/module-pricing": {
+    "width": 1280,
+    "height": 703
+  },
+  "studio-r7/module-faq": {
+    "width": 1280,
+    "height": 516
+  },
+  "studio-r7/module-gallery": {
+    "width": 1280,
+    "height": 577
+  },
+  "studio-r7/module-compare": {
+    "width": 1280,
+    "height": 579
+  },
+  "studio-r7/module-leadform": {
+    "width": 1280,
+    "height": 636
+  },
+  "studio-r7/lab-modules": {
+    "width": 1440,
+    "height": 12600
+  },
+  "studio-r7/lib-parts": {
+    "width": 1440,
+    "height": 3600
+  },
+  "studio-r7/lib-part": {
+    "width": 1440,
+    "height": 1400
+  },
+  "studio-r7/lib-principles": {
+    "width": 1440,
+    "height": 3600
+  },
+  "studio-r7/lab-flow-scroll-poster": {
+    "width": 1280,
+    "height": 800
   }
 }

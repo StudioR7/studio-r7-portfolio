@@ -51,6 +51,28 @@ function BlockView({ block }: { block: Block }) {
       );
     }
 
+    case "video": {
+      const label = `${block.title} (screen recording, no sound)`;
+      if (block.frame === "phone") {
+        return (
+          <figure className="grid items-center gap-8 sm:grid-cols-[272px_1fr]">
+            <Shot src={block.poster} video={block.video} alt={label} frame="phone" />
+            <figcaption>
+              <Explanation title={block.title} body={block.body} points={block.points} />
+            </figcaption>
+          </figure>
+        );
+      }
+      return (
+        <figure>
+          <figcaption className="mb-6 max-w-2xl">
+            <Explanation title={block.title} body={block.body} points={block.points} />
+          </figcaption>
+          <Shot src={block.poster} video={block.video} alt={label} frame={block.frame} />
+        </figure>
+      );
+    }
+
     case "flow":
       return (
         <div>

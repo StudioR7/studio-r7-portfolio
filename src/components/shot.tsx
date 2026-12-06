@@ -1,4 +1,5 @@
-import { image } from "@/content";
+import { asset, image } from "@/content";
+import { LoopVideo } from "./loop-video";
 import type { Frame } from "@/content/types";
 
 type Props = {
@@ -8,16 +9,21 @@ type Props = {
   /** Load straight away (first screen of a page). */
   eager?: boolean;
   className?: string;
+  /** Key of a screen recording under public/work: plays in place of the picture, which becomes its poster. */
+  video?: string;
 };
 
 /**
  * A screenshot in a device frame. Screens taller than the frame scroll inside
  * it, so a full page can be read without leaving the story.
  */
-export function Shot({ src, alt, frame, eager, className = "" }: Props) {
+export function Shot({ src, alt, frame, eager, className = "", video }: Props) {
   const img = image(src);
-  const ratio = img.height / img.width;
-  const picture = (
+  // A recording never scrolls inside its frame: it is one screen tall.
+  const ratio = video ? 0 : img.height / img.width;
+  const picture = video ? (
+    <LoopVideo src={asset(`/work/${video}.mp4`)} poster={img.src} width={img.width} height={img.height} label={alt} />
+  ) : (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={img.src}

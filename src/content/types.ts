@@ -12,6 +12,18 @@ export type Block =
       points?: string[];
     }
   | {
+      /** A short silent screen recording that loops, with its written explanation. */
+      type: "video";
+      /** Key of the .mp4 under public/work (no extension). */
+      video: string;
+      /** Image key of the first frame, shown before the video plays and when motion is reduced. */
+      poster: string;
+      frame: Frame;
+      title: string;
+      body: string[];
+      points?: string[];
+    }
+  | {
       /** A numbered sequence of screens: one flow, step by step. */
       type: "flow";
       title: string;
