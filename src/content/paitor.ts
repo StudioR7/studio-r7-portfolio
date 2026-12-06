@@ -7,9 +7,9 @@ export const paitor: Project = {
   kind: "Free used-car listing tool, and PaiTor Pro for car yards",
   tagline: "Sell your car yourself. Let it go on.",
   summary:
-    "A free tool that helps a Thai car owner make a listing buyers trust: guided photos, honest declarations, and share images for LINE and Facebook. PaiTor Pro is the back office for dealers, designed for the desk and the lot as two different experiences.",
+    "A free tool that helps a Thai car owner make a listing buyers trust: guided photos, honest declarations, and share images for LINE and Facebook. Buyers also get running-cost, finance and insurance estimates from public rules. PaiTor Pro is the back office for car yards, in a pilot where the team sets yards up while sign-up stays closed.",
   status: "Live",
-  period: "November 2026",
+  period: "November to December 2026",
   url: { label: "paitor.app", href: "https://paitor.app/en" },
   cover: "paitor/live-home",
   coverFrame: "browser",
@@ -30,13 +30,13 @@ export const paitor: Project = {
     "Playwright",
   ],
   facts: [
-    { value: "296", label: "commits across all branches" },
+    { value: "724", label: "commits across all branches" },
     { value: "17", label: "brand characters, drawn as layered vector art" },
     { value: "43", label: "dealer back-office screens and states designed as working HTML" },
-    { value: "27", label: "research papers in the product library" },
+    { value: "69", label: "research documents in the product library index" },
   ],
   honest:
-    "The design-kit screens on this page are marked \"concept art\" because they are the approved design, drawn before the build. The first stages of PaiTor Pro (business accounts, stock, the car editor and import) are now in the main code behind a switch, and are not released. Banner ads are built end to end but take no real payments yet. Dealer screens use sample data and sample prices, labelled on every screen. The Chinese version is machine-drafted and waiting for a native review.",
+    "paitor.app is live in Thai, English and Chinese, and the pictures marked \"live\" below are taken from it. The design-kit screens are the approved design, drawn before the build, and are not live screens. PaiTor Pro is a pilot: business sign-up is switched off while a legal review is open, so the team sets up yards, and most dealer features are built but switched off. The page \"Since 18 November\" says which is which. Banner ads are built end to end but take no real payments; they are sold in person, by design. The listings on the site are examples, labelled as such, with AI-made photos. The Thai and Chinese text had an AI review and is waiting for a native read.",
   chapters: [
     {
       id: "idea",
@@ -184,6 +184,94 @@ export const paitor: Project = {
       ],
     },
     {
+      id: "since-nov-18",
+      title: "Since 18 November",
+      intro:
+        "Three weeks of work, sorted by what a visitor can use today. Each line says if it is live, built but switched off, or only designed. Counts are from the repository on 6 December.",
+      blocks: [
+        {
+          type: "list",
+          title: "Live on paitor.app today",
+          intro: "Checked on the public site on 6 December.",
+          items: [
+            { title: "Ownership cost, side by side", body: "Up to three cars of any fuel type, over the years you keep them. It uses dated public figures and invents nothing. No car or brand pays to be shown." },
+            { title: "Running cost on every car page", body: "Road tax and compulsory insurance worked out from the car's engine and age, a monthly finance estimate at the most the Bank of Thailand allows, and a voluntary insurance estimate from the insurance regulator's rate rules. The buyer can change the down payment, term and rate." },
+            { title: "Check before you buy", body: "A page of official numbers to call, a scam report path and a printable checklist, with a source against each line and the date they were checked." },
+            { title: "A dealers page that starts with the problem", body: "Four market figures from a cited news report, three pains, and how PaiTor answers them. The figures and the source are shown on the page." },
+          ],
+        },
+        {
+          type: "shot",
+          image: "paitor/live-dealers-problem",
+          frame: "browser",
+          title: "The dealers page, pain first",
+          body: [
+            "The page opens on what is hard for a car yard: fewer buyers, each one has to find the yard, trust it and get an answer the same day. The figures are quoted from a Krungthai COMPASS report as reported by Thairath on 9 March 2026, and the page links to it.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "paitor/live-car-costs",
+          frame: "browser",
+          title: "What a car costs to run",
+          body: [
+            "Taken from a car page on the live site. This car is an example listing: it is not for sale, and its photos are made with AI. The page says so in a box beside the price.",
+            "Road tax, compulsory insurance and a finance estimate appear under the description, and each line says where the number comes from.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "paitor/live-buy-safely",
+          frame: "browser",
+          title: "Check before you buy",
+          body: [
+            "The three phone numbers a buyer may need come first. Each one carries a source number that points to the official page.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "paitor/live-dealers-card",
+          frame: "browser",
+          title: "The yard card, still being developed",
+          body: [
+            "A card that sits among the cars and turns, on scroll, to the yard's own logo, colours, name and phone. It is on the live dealers page and marked \"being developed right now\". Real yards cannot use it yet.",
+            "The yard in the picture, Example Motors, is made up, and the car pictures are AI-made. The page says so under the card.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "paitor/live-dealers-phone",
+          frame: "phone",
+          title: "The dealers page on a phone",
+          body: ["The same page at phone size, with its example yard marked \"Example, AI image\"."],
+        },
+        {
+          type: "list",
+          title: "Built and in the code, switched off",
+          intro: "Each of these has its own switch in the database, merged to the main code, and tested. None is open to the public. Read from the pull requests and the project's status file.",
+          items: [
+            { title: "PaiTor Pro as a pilot", body: "Business accounts, stock, the car editor and import exist. Sign-up is off while a legal question is open, so the team loads each yard's stock sheet for it. Public yard pages are off too." },
+            { title: "A yard's colour, logo and card", body: "A yard picks a colour and uploads a logo. A moderator approves the logo before it shows anywhere. The card carries them among the cars, in the share pictures and on the window sticker." },
+            { title: "Stock feed and enquiries for dealer sites", body: "A read-only key and a feed of a yard's cars, signed webhooks, and enquiries sent back as signed copies the owner can export." },
+            { title: "Dealer rules that protect buyers", body: "A yard car can only go live with five required photo angles, and a seller can add proof photos for declarations such as flood or accident history." },
+            { title: "Registration-book scan", body: "Fills in a car from a photo of the car-details page. The owner count stays the seller's own answer." },
+            { title: "Founding dealers row and yard-to-yard referrals", body: "A row of founding listers above results that is never marked as paid, and a referral link a yard can share, with a yearly cap." },
+            { title: "Finance-company enquiries", body: "A buyer can ask a finance company for offers, with a one-time SMS code, a recorded consent, signed delivery to the partner, a dispute step and a monthly statement." },
+          ],
+        },
+        {
+          type: "list",
+          title: "Designed or planned, not built",
+          intro: "Nothing here is released, and some of it may change.",
+          items: [
+            { title: "The wider intelligence plan", body: "The plan has stages from stock truth to resale value. Two pieces are built: stock facts a yard keeps private, and the ownership-cost compare above. The rest is a plan on paper." },
+            { title: "A card inside search results", body: "It would change how results are ordered, so it waits for a decision and a lawyer." },
+            { title: "Affiliate banners", body: "Research only. Insurance and loan products are left out on purpose after a regulator notice." },
+          ],
+        },
+      ],
+    },
+    {
       id: "brand",
       title: "The brand",
       intro:
@@ -267,7 +355,7 @@ export const paitor: Project = {
           type: "schema",
           title: "The data model, simplified",
           intro: "The car catalogue on top, a listing in the middle, and what buyers do with it below. An arrow reads \"belongs to\".",
-          note: "Simplified from the Postgres schema. The real database has about 100 tables; fields and access rules are left out here.",
+          note: "Simplified from the Postgres schema. The real database has about 150 tables, counted from its 98 migrations; fields and access rules are left out here.",
           columns: 3,
           entities: [
             { id: "make", name: "Make", note: "Toyota, Honda…", col: 0, row: 0 },
@@ -295,7 +383,7 @@ export const paitor: Project = {
           type: "list",
           title: "What is tested, and how",
           items: [
-            { title: "Database rules tested as SQL", body: "35 SQL test files cover who can read and write what, search, alerts, offers and chat, run against a real Postgres engine in memory." },
+            { title: "Database rules tested as SQL", body: "82 SQL test files cover who can read and write what, search, alerts, offers, chat, dealer stock and partner leads, run against a real Postgres engine in memory. Many are also checked by sabotage: a rule is broken on purpose to make sure a test notices." },
             { title: "Chat under stress", body: "Buyer and seller chat has chaos, soak and load test scripts, plus web push notifications." },
             { title: "Search alerts and price history", body: "A saved search sends a daily alert, and every price change is kept." },
             { title: "A screenshot audit", body: "One script captures every page at desktop and phone width in three languages, so a design review looks at the real thing." },

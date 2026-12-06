@@ -1206,5 +1206,33 @@
   "studio-r7/lab-flow-scroll-poster": {
     "width": 1280,
     "height": 800
+  },
+  "paitor/live-dealers-problem": {
+    "width": 1440,
+    "height": 900
+  },
+  "paitor/live-dealers-card": {
+    "width": 1440,
+    "height": 480
+  },
+  "paitor/live-dealers-phone": {
+    "width": 780,
+    "height": 1688
+  },
+  "paitor/live-car-costs": {
+    "width": 1440,
+    "height": 900
+  },
+  "paitor/live-buy-safely": {
+    "width": 1440,
+    "height": 900
+  },
+  "dee-wan-nee/live-how-it-works": {
+    "width": 1440,
+    "height": 900
+  },
+  "dee-wan-nee/live-value": {
+    "width": 1440,
+    "height": 900
   }
 }

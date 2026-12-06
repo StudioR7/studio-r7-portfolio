@@ -31,6 +31,11 @@ export const papers: Paper[] = [
   { project: "PaiTor", kind: "Research", title: "The research library", length: "26 documents, about 9,400 lines", summary: "Four questions, each researched three times and then combined: dealer stock sync, the money model, ranking, and growth. Stored in the product's own database for reuse." },
   { project: "PaiTor", kind: "Design", title: "Dealer back office specification", length: "3 documents, 216 lines, with 36 working mock-ups", summary: "\"The office\" and \"the lot\": two experiences for one dealer, every screen and state, and how paid placement is labelled." },
   { project: "PaiTor", kind: "Design", title: "Brand story and cast", length: "510 and 301 lines", summary: "The world of the soi, the seventeen characters, how they speak, and the rules for what they may never do." },
+  { project: "PaiTor", kind: "Plan", title: "Founding dealer plan", length: "131 lines", summary: "The launch plan for car yards in order: marks, stock truth, import, photo rules, stock feed, enquiries and sharing, with the owner's decision on each step." },
+  { project: "PaiTor", kind: "Plan", title: "Intelligence master plan", length: "715 lines", summary: "A staged plan from stock facts to resale value, and the rule that any pooled data carries no names. Two of its pieces are built; the rest is planned." },
+  { project: "PaiTor", kind: "Research", title: "Voluntary insurance estimate", length: "94 lines, plus four appendices of 59 to 236 lines", summary: "What the insurance regulator's rate rules give for a car, checked against market prices, and the legal limits on showing it to buyers." },
+  { project: "PaiTor", kind: "Design", title: "Partner lead forms and delivery", length: "129 lines", summary: "How a buyer asks a finance company for offers: consent, a one-time SMS code, signed delivery, disputes and a monthly statement." },
+  { project: "PaiTor", kind: "Research", title: "Affiliate banners", length: "110 lines", summary: "Which affiliate offers fit a used-car site, and which are left out on purpose, such as insurance and loans." },
   { project: "PaiTor", kind: "Design", title: "Quality pass", length: "287 lines", summary: "A screenshot audit of every page at two widths in three languages, with each finding and its fix." },
 
   // RevIQ
