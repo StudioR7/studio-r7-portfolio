@@ -7,9 +7,9 @@ export const deeWanNee: Project = {
   kind: "Restaurant deals and discovery platform, inside LINE",
   tagline: "Great food. Last-minute deals. Today.",
   summary:
-    "A Bangkok platform where restaurants fill quiet tables with same-day deals and diners claim them in LINE. Six characters, three languages, and a redemption flow that never asks staff to type a bill.",
+    "A Bangkok platform where restaurants fill quiet tables with same-day deals and diners claim them in LINE. Live at www.deewannee.com since November, with an official, LINE-verified account. Six characters, three languages, and a redemption flow that never asks staff to type a bill.",
   status: "Live in Bangkok",
-  period: "October to November 2026",
+  period: "October to December 2026",
   url: { label: "deewannee.com", href: "https://www.deewannee.com/en" },
   cover: "dee-wan-nee/live-home",
   coverFrame: "browser",
@@ -30,13 +30,13 @@ export const deeWanNee: Project = {
     "Playwright",
   ],
   facts: [
-    { value: "222", label: "commits in the repo" },
-    { value: "77", label: "screens across the public site, admin and LINE apps" },
+    { value: "231", label: "commits on the build branch that runs the live site" },
+    { value: "78", label: "screens across the public site, admin and LINE apps" },
     { value: "46", label: "database migrations, with 47 SQL test files" },
-    { value: "3 × 3,573", label: "languages × translated text keys, kept in step" },
+    { value: "3 × 3,575", label: "languages × translated text keys, kept in step" },
   ],
   honest:
-    "Dee Wan Nee is live in Bangkok and now onboarding its first restaurants. The diner and staff apps run inside LINE and need a LINE login, so this page shows the public site, the example pages and the brand, and describes the in-LINE flows in words. The example restaurant and chef are made up and labelled so on the live site.",
+    "Dee Wan Nee is live in Bangkok at www.deewannee.com, in Thai, English and Chinese, and is bringing on its first restaurants. Event-menu payments are built but switched off. The diner and staff apps run inside LINE and need a LINE login, so this page shows the public site, the example pages and the brand, and describes the in-LINE flows in words. The example restaurant and chef are made up and labelled so on the live site.",
   chapters: [
     {
       id: "idea",
@@ -103,6 +103,26 @@ export const deeWanNee: Project = {
         },
         {
           type: "shot",
+          image: "dee-wan-nee/live-how-it-works",
+          frame: "browser",
+          title: "The deal, shown on the home page",
+          body: [
+            "Five steps, with the restaurant's side drawn as a phone: amount off, minimum spend, hours, and a QR code ready to share. The phone is labelled as an example.",
+            "\"Nobody types the bill\" is stated on the page, in the staff step.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "dee-wan-nee/live-value",
+          frame: "browser",
+          title: "What a deal leaves a restaurant",
+          body: [
+            "A public page that works through three examples with the real fee: a quiet-hours deal, a busy-hours package for four and a set lunch for two. Every line from the guest's bill to what the restaurant keeps is shown, and the page says the numbers are estimates, not a promise of profit.",
+            "It can be printed or saved as a one-pager for an owner to take away.",
+          ],
+        },
+        {
+          type: "shot",
           image: "dee-wan-nee/live-restaurant",
           frame: "browser",
           title: "What guests see",
@@ -133,14 +153,15 @@ export const deeWanNee: Project = {
         },
         {
           type: "list",
-          title: "Added in the latest build",
-          intro: "Built and tested in the second half of November.",
+          title: "Added in the second half of November",
+          intro: "Part of the code that runs the live site. Event menus cannot take payment yet; the rest is in use.",
           items: [
             { title: "\"Who are you?\" in LINE", body: "A new friend picks Foodie, Restaurant or Chef and pro, and gets a short menu made for that role. A restaurant owner finds and adds their place in one to three taps." },
             { title: "Follow and save", body: "Diners save restaurants and follow chefs, then see their deals and posts in one Following feed. Follows are private: no public counts, no likes." },
             { title: "Posts on Palate", body: "Chefs post a few words and up to six photos. Early posts are checked by a person first, and anyone can report a post without signing in." },
             { title: "Event menus", body: "Restaurants set up set menus for events: price per person, allergens, seats per date and a refund rule. They cannot be published until payments are switched on." },
             { title: "Restaurants refer restaurants", body: "A restaurant shares its link, and when the place it brought in publishes a first deal, both get a month of lower fees, counted and applied automatically." },
+            { title: "Verified by LINE", body: "The LINE account was approved as an official, verified account on 19 November. From 22 November the site says so beside every add-friend button, in all three languages. The Facebook and LinkedIn pages are linked from the footer since 30 November." },
             { title: "Deal results", body: "Owners see, per deal, how many vouchers were claimed, used and left over across 7, 30 and 90 days." },
           ],
         },

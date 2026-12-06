@@ -7,11 +7,19 @@ import { papers } from "@/content/papers";
 const DISCIPLINES = [
   { title: "Apps", body: "Invoicing, a business card maker, chat demos, a quote engine, a client portal: one page each.", href: "/apps/" },
   { title: "Websites", body: "Bilingual, fast, built for phones first and written in plain words.", href: "/work/studio-r7/" },
+  { title: "Motion", body: "32 motions and 18 page modules in one library, each tested with motion on and off.", href: "/work/studio-r7/#flow-lab" },
   { title: "Flows", body: "The step-by-step paths people actually take: a brief, a sale, a redemption, a delivery.", href: "/work/paitor/#flow" },
   { title: "Brands", body: "Logo systems, colour and type, and two full casts of characters.", href: "/design/" },
   { title: "Chat channels", body: "LINE apps, rich menus and message cards, WhatsApp catalogues, Telegram.", href: "/design/#chat" },
+  { title: "Quality checks", body: "Accessibility, speed, links and page layout checked on every public page, in both languages, every week.", href: "/work/studio-r7/#modules" },
   { title: "Papers", body: "Research, architecture and decision records written before the code.", href: "/papers/" },
 ];
+
+/** Adds up the "commits" fact of every project page, so this total always matches the pages. */
+const COMMITS = projects
+  .flatMap((project) => project.facts)
+  .filter((fact) => fact.label.includes("commits"))
+  .reduce((total, fact) => total + Number(fact.value.replace(/,/g, "")), 0);
 
 export default function Home() {
   return (
@@ -38,7 +46,7 @@ export default function Home() {
           <dl className="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-night-line pt-9 lg:grid-cols-4">
             {[
               ["4", "products, each its own codebase"],
-              ["3,152", "commits across the repositories shown"],
+              [COMMITS.toLocaleString("en-US"), "commits across the repositories shown"],
               ["3", "languages: Thai, English, Chinese"],
               [String(papers.length), "papers summarised on this site"],
             ].map(([value, label]) => (
@@ -54,7 +62,7 @@ export default function Home() {
       <section className="border-b border-line bg-surface">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
           <Eyebrow>What is in here</Eyebrow>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {DISCIPLINES.map((item) => (
               <li key={item.title}>
                 <Link href={item.href} className="group block h-full rounded-xl border border-line bg-white p-5 hover:border-primary">

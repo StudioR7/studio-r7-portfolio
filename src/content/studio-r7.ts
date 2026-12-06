@@ -4,16 +4,16 @@ export const studioR7: Project = {
   slug: "studio-r7",
   name: "Studio R7",
   kind: "Agency website, free apps and client platform",
-  tagline: "You know the problem. We make the technology work.",
+  tagline: "A website. And everything it needs to grow.",
   summary:
-    "The studio's own site, built as a product: a bilingual website with a build-once offer, a guided project brief, two free business apps, a client back end and the first parts of a typed growth engine.",
+    "The studio's own site, built as a product: a bilingual website with a build-once offer, a one-page flagship told in motion, a library of reusable parts and motions that every client site is built from, a guided project brief, two free business apps and a client back end.",
   status: "Live",
-  period: "October to November 2026",
+  period: "October to December 2026",
   url: { label: "studior7.com", href: "https://studior7.com/en" },
   cover: "studio-r7/live-home",
   coverFrame: "browser",
   band: "bg-band-blue",
-  disciplines: ["Website", "Web apps", "Flows", "Branding", "Social kits", "Research"],
+  disciplines: ["Website", "Motion", "Design system", "Web apps", "Flows", "Branding", "Research"],
   stack: [
     "Next.js 16",
     "React 19",
@@ -25,17 +25,18 @@ export const studioR7: Project = {
     "Zod",
     "Vitest",
     "Playwright",
+    "shadcn registry",
     "axe",
     "Lighthouse CI",
   ],
   facts: [
-    { value: "879", label: "commits in the repo" },
-    { value: "72", label: "public pages in the sitemap (36 in English, 36 in Thai)" },
-    { value: "272", label: "test files" },
-    { value: "2", label: "free apps, live" },
+    { value: "1,348", label: "commits in the repo" },
+    { value: "78", label: "public pages in the sitemap (39 in English, 39 in Thai)" },
+    { value: "578", label: "test files" },
+    { value: "128", label: "library records: 44 parts, 34 motions, 18 page modules, 22 principles and more" },
   ],
   honest:
-    "Studio R7 publishes no client case studies yet, and the site says so. Everything on this page is the studio's own product. The client back end is built but open only to signed-in clients, the Thai copy is waiting for a native review, and most of the growth engine is planned, not shipped.",
+    "Studio R7 publishes no client case studies yet, and the site says so. Everything on this page is the studio's own product; the one client site shown, Upright Thailand, is a site the studio built and runs, and is shown the same way on studior7.com. The labs and the Library are internal: the screens here use sample content, marked as such. The client back end is open only to signed-in clients, the Thai copy is waiting for a native review, and much of the growth engine is planned, not shipped.",
   chapters: [
     {
       id: "idea",
@@ -47,10 +48,10 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-home",
           frame: "browser",
-          title: "A home page that leads with the customer's problem",
+          title: "A home page that grows one step at a time",
           body: [
-            "The first screen says what the studio does in one sentence and shows it in one picture: LINE, WhatsApp and Telegram on the left, confirmed bookings and replies waiting for approval on the right, Studio R7 in the middle.",
-            "The promise is about results, not software: more from every lead that already reaches the business. There is one main action, Start a brief, and one quiet link that asks what the visitor is building.",
+            "The first screen says what the studio sells in one line: a website, and everything it needs to grow. Beside it are real screenshots of sites the studio built, not mock-ups.",
+            "Below come the promise in three lines (the price first, nothing charged until you approve, everything in your name) and four steps a business can take one at a time: Website, Connect, Automate, Scale. Each step says plainly whether it works today, works in part, or is planned.",
           ],
           points: ["English and Thai from the first commit", "Phone and desktop are designed separately", "No stock photos of people shaking hands"],
         },
@@ -58,9 +59,9 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-pricing",
           frame: "browser",
-          title: "Pricing that explains itself",
+          title: "Every price, shown before you decide",
           body: [
-            "Build once, then choose how it keeps running. The build is paid once; a care plan keeps it hosted and updated, or the platform adds automation per user. Each build comes in three tiers, and every price includes VAT.",
+            "Pick a step or a bundle and see its three packages, each with VAT included and the price without VAT beside it. A website is paid once; a care plan is optional and comes later, only if the client wants it.",
             "Every price comes from one price book that the studio approves in its own admin, so the page, the brief and the quote can never disagree.",
           ],
         },
@@ -75,6 +76,26 @@ export const studioR7: Project = {
           ],
         },
         {
+          type: "shot",
+          image: "studio-r7/industry-spa-en",
+          frame: "browser",
+          title: "Pages per industry",
+          body: [
+            "Spa and wellness, professional firms, and home improvement and energy each have their own page: the problems that trade knows, what the customer sees, and packages named for that trade.",
+            "Each page ends the way every page on the site now ends: with a person to talk to, on LINE or WhatsApp.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "studio-r7/site-upright",
+          frame: "browser",
+          title: "A client site the studio built and runs",
+          body: [
+            "Upright Thailand helps foreign founders set up a company in Thailand, and leads with what it refuses to do: no nominee shareholders. A short set of questions shows a founder's route on screen before anyone asks for their details.",
+            "The studio built the site and runs it; studior7.com shows it among the live sites.",
+          ],
+        },
+        {
           type: "gallery",
           title: "The same pages on a phone",
           intro: "Most visitors arrive from LINE on a phone, so the phone layout is its own design, not a squeezed desktop.",
@@ -82,9 +103,77 @@ export const studioR7: Project = {
           columns: 4,
           items: [
             { image: "studio-r7/live-home-phone", caption: "Home, English" },
-            { image: "studio-r7/live-home-th-phone", caption: "Home, Thai, with the honest draft notice" },
+            { image: "studio-r7/live-home-th-phone", caption: "Home, Thai" },
             { image: "studio-r7/live-pricing-phone", caption: "Pricing" },
             { image: "studio-r7/live-demos-phone", caption: "Live chat demos" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "flagship",
+      title: "One page, the whole offer",
+      intro:
+        "If Studio R7 had only one page, this would be it. The flagship page tells the whole offer in chapters, and each chapter is carried by a different motion from the studio's own library.",
+      blocks: [
+        {
+          type: "video",
+          video: "studio-r7/flow-scroll-en",
+          poster: "studio-r7/flow-scroll-en-poster",
+          frame: "browser",
+          title: "Scrolled once, top to bottom",
+          body: [
+            "A real screen recording of studior7.com/en/flow with motion on. The heading arrives, chapters split and slide as they reach the screen, the channels run as a sideways river, the module library shuffles and turns its cards.",
+            "Every chapter links to the page that goes deeper, so the flagship works as a hub: one page to share, many pages to land on from search.",
+          ],
+          points: [
+            "Thai and English; the Thai page is the main search page, because Thai searches outnumber English ones about ten to one",
+            "Lighthouse 100 for performance, accessibility and best practice on the English preview",
+            "Each package button opens a short brief that already knows which package was chosen",
+          ],
+        },
+        {
+          type: "shot",
+          image: "studio-r7/flow-desktop-en",
+          frame: "browser",
+          title: "The same page, at rest",
+          body: [
+            "With the site's Animations switch off, or the device set to reduce motion, every motion settles into its resting state and the page reads as a calm, complete document. Nothing is hidden behind an animation.",
+            "Chapters, in order: websites that move, a site in your customer's hand, personal branding, automation, your chat channels, the free tools, the module library, sites the studio built and runs, one-page packages, how it works, the promise, and questions people ask before they write.",
+          ],
+        },
+        {
+          type: "gallery",
+          title: "On a phone, in both languages",
+          intro: "The Thai page shows Thai screen captures inside its device chapter, not the English ones.",
+          frame: "phone",
+          columns: 3,
+          items: [
+            { image: "studio-r7/flow-phone-en", caption: "English" },
+            { image: "studio-r7/flow-phone-th", caption: "Thai" },
+            { image: "studio-r7/flow-hero-phone-th", caption: "The Thai heading, first screen" },
+          ],
+        },
+        {
+          type: "video",
+          video: "studio-r7/flow-scroll-phone-th",
+          poster: "studio-r7/flow-scroll-phone-th-poster",
+          frame: "phone",
+          title: "The Thai page, scrolled on a phone",
+          body: [
+            "A phone is not a squeezed desktop: chapters stack into one column, the device chapter shows the Thai site on a laptop and two phones, and the main action stays within thumb reach at the bottom.",
+            "The moving heading splits Thai by word boundaries, not by spaces (Thai has none between words), so a line never breaks in the middle of a word. The yellow bar says the Thai text is a draft waiting for a native reader.",
+          ],
+        },
+        {
+          type: "list",
+          title: "One-page websites, at a fixed price",
+          intro: "The flagship also sells the studio's smallest product. The prices are on the page, with VAT included.",
+          items: [
+            { title: "One-page Essential, ฿9,900", body: "A first screen, a footer and 4 sections of the client's choice, up to 4 products or services with prices. Ready in 3 working days once the material is complete." },
+            { title: "One-page Growth, ฿19,900", body: "6 sections, up to 8 products or services, and a LINE and WhatsApp chat button. Ready in 5 working days." },
+            { title: "One-page Connected, ฿29,900", body: "10 sections and up to 16 products or services: a full shop window on one page. Ready in 7 working days." },
+            { title: "In every package", body: "Thai and English, two rounds of changes, the Google basics, 12 months of hosting, and the client's own back end with Name Card Maker and Invoice Maker. Faster delivery is 15% more." },
           ],
         },
       ],
@@ -192,10 +281,10 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-demos",
           frame: "browser",
-          title: "One venue, one evening, in chat",
+          title: "One spa, one Saturday, in chat",
           body: [
-            "A made-up restaurant runs a full evening through LINE, WhatsApp and Telegram: a booking arrives, a deposit is paid by PromptPay, the kitchen is told, the guest gets a reminder.",
-            "The visitor can step through it message by message.",
+            "A made-up spa runs its Saturday through LINE, WhatsApp and Telegram. The chat screens are real; the spa and its guests are fictional, and the page says so in its first lines.",
+            "The visitor watches the day unfold message by message, then can plan the same thing for their own business.",
           ],
         },
         {
@@ -217,6 +306,144 @@ export const studioR7: Project = {
             { image: "studio-r7/section-stack-assembly", caption: "One booking, five layers, under a second" },
             { image: "studio-r7/section-brand-board", caption: "A brand set for a made-up restaurant" },
             { image: "studio-r7/section-telegram-demo", caption: "Following one guest from first message to kitchen" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "flow-lab",
+      title: "The Flow lab: every motion, live",
+      intro:
+        "Before a motion reaches a client's page it lives in the Flow lab, an internal page where each one runs next to the site's Animations switch, so it is judged with motion on and with motion off.",
+      blocks: [
+        {
+          type: "video",
+          video: "studio-r7/lab-flow-scroll",
+          poster: "studio-r7/lab-flow-scroll-poster",
+          frame: "browser",
+          title: "The lab, scrolled",
+          body: [
+            "A screen recording of the lab on the studio's machine. Each panel carries its record number, so what you see here is exactly what the Library describes. All content is sample content and says so.",
+          ],
+          points: ["32 motions on the public site, each with its own record", "One switch turns every motion off, site-wide", "Made-up content only, labelled as samples"],
+        },
+        {
+          type: "gallery",
+          title: "A few of the motions",
+          intro: "Each one looks and behaves visibly differently from its neighbours. Look-alikes are merged into one record instead of being added: a first brief of 25 motions became 20.",
+          frame: "plain",
+          columns: 2,
+          items: [
+            { image: "studio-r7/motion-heroexit", caption: "Hero exit: the first screen sinks away as the page begins" },
+            { image: "studio-r7/motion-river", caption: "Card river: cards flow sideways; press one to turn it over" },
+            { image: "studio-r7/motion-ring", caption: "Ring: modules turn around a centre as you scroll" },
+            { image: "studio-r7/motion-shuffle", caption: "Shuffle: filter, and the cards move to their new places" },
+            { image: "studio-r7/motion-spot", caption: "Light and lean: cards light up and tilt toward the pointer" },
+            { image: "studio-r7/motion-depth", caption: "Depth: the phone drifts faster than the page behind it" },
+            { image: "studio-r7/motion-glass", caption: "Glass that bends whatever is behind it" },
+            { image: "studio-r7/motion-portal", caption: "Portal: a frame that opens into the whole screen" },
+          ],
+        },
+        {
+          type: "list",
+          title: "Rules every motion follows",
+          intro: "Motion is only worth having if it never costs the visitor anything.",
+          items: [
+            { title: "A resting state", body: "With reduced motion, each motion becomes a fade or nothing, and the content is fully readable. A page check flags anything left hidden." },
+            { title: "Only transform and opacity", body: "Motions move things without making the browser lay the page out again. A test across the whole codebase refuses the slower kinds." },
+            { title: "Measured, not guessed", body: "Durations and easing curves are named tokens. Changing one value changes every motion that uses it." },
+            { title: "Loaded only where used", body: "The flagship's motion styles load on the pages that use them, not on every page of the site." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "modules",
+      title: "Eighteen page modules, in any order",
+      intro:
+        "A one-page site is assembled from modules: hero, trust bar, benefits, products, how it works, gallery, video, testimonials, case study, compare, pricing, FAQ, lead form, map and hours, AI chat, chat button, closing band and footer. Any module can follow any other; the page itself owns the seams between them.",
+      blocks: [
+        {
+          type: "shot",
+          image: "studio-r7/lab-modules",
+          frame: "browser",
+          title: "The module lab",
+          body: [
+            "All 18 modules on one internal page, in any order the address asks for, so a new combination can be seen before it is promised to a client.",
+            "Every module card carries a stamp that says which package includes it, so the price and the page can never disagree.",
+          ],
+        },
+        {
+          type: "gallery",
+          frame: "plain",
+          columns: 2,
+          items: [
+            { image: "studio-r7/module-hero", caption: "Hero: one headline, one main action" },
+            { image: "studio-r7/module-pricing", caption: "Pricing: clear prices, one recommended" },
+            { image: "studio-r7/module-faq", caption: "Questions: answers arrive like a chat, with filters" },
+            { image: "studio-r7/module-gallery", caption: "Gallery: real pictures on a night band" },
+            { image: "studio-r7/module-compare", caption: "Compare: options side by side" },
+            { image: "studio-r7/module-leadform", caption: "Lead form: says what happens next" },
+          ],
+        },
+        {
+          type: "list",
+          title: "Checked by code, not by taste",
+          intro: "A page plan is data, so it can be checked before anyone builds it, and the built page is checked again.",
+          items: [
+            { title: "The plan", body: "Hero first, footer last, nothing twice, nothing that is not built yet, and no more sections than the package allows. Each package has a template that passes." },
+            { title: "The rendered page", body: "Nine composition checks read the finished page: one main heading, one main action, named sections, quiet headings, and a last section that ends with a next step." },
+            { title: "Every week, on the live site", body: "The page check reads the live sitemap and runs on every public page in Thai and English, with accessibility, speed and links." },
+            { title: "Overrides are written down", body: "A check can be accepted on purpose, but only with a written reason, and it stays listed." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "library",
+      title: "The Library: one source for every part",
+      intro:
+        "Every reusable piece of the studio's work is a record in one library: interface parts, motions, page modules, interaction presets, tokens and the design principles behind them. People and AI sessions read the same records, so the next site starts from the last one.",
+      blocks: [
+        {
+          type: "shot",
+          image: "studio-r7/lib-parts",
+          frame: "browser",
+          title: "Parts, with a real picture of each",
+          body: [
+            "The Library lives in the studio's own back end: 106 parts today, from buttons and dialogs to motions and whole page sections. Each has a picture taken from the live labs by a script, a search that ranks a part's own name first, and filters by kind and approval.",
+            "The screens here are from the sample workspace, with sample content.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "studio-r7/lib-part",
+          frame: "browser",
+          title: "One part, and its motion lab",
+          body: [
+            "A part's page says what it is for, when not to use it, how it looks and moves, its accessibility notes and the design rules it follows.",
+            "The motion lab sits on the same page. Pick a starting point (the house setting, or a brisker or calmer one), move the durations, change the curves, slow everything down five times, and press Play again: the real part moves with the new values and nothing else on the page changes.",
+            "Nothing is saved. The setting is kept in the address so it can be shared, and the changed values are given as code to copy when the owner decides on a new house setting.",
+          ],
+        },
+        {
+          type: "shot",
+          image: "studio-r7/lib-principles",
+          frame: "browser",
+          title: "Twenty-two principles, and how sure we are",
+          body: [
+            "What is known about how people see, choose and remember, in plain words, each with a small drawing: Fitts's law, Hick's law, the peak-end rule, progressive disclosure and more.",
+            "Each says how sure the studio is: shown in studies (13), common practice (7) or our working guess (2). Every house rule a part follows links to the principle behind it, so an argument about design starts from the same page.",
+          ],
+        },
+        {
+          type: "list",
+          title: "How a part becomes reusable",
+          items: [
+            { title: "Approve in one press", body: "The owner's Approve button opens a change request that records the approval, so the history lives with the code." },
+            { title: "Install anywhere", body: "Approved parts are packaged as a private registry: one command adds a part to another project. Built, switched off until it is needed." },
+            { title: "Pictures that stay true", body: "When a part changes version, its picture is taken again from the lab. A check fails if a part has no picture." },
+            { title: "No near-duplicates", body: "Before anything is added, the library is searched. If something close exists, it is extended instead." },
           ],
         },
       ],
@@ -302,7 +529,7 @@ export const studioR7: Project = {
           title: "The engine map",
           body: [
             "Every block, what it needs before it can be built, who calls whom at run time, and where each one stands today. The dependency diagrams in the docs are generated from the code, and the build fails if they drift.",
-            "Most blocks are still planned. The map shows that plainly: today 2 are built, 1 is in review, 9 are being built and 24 are planned.",
+            "Many blocks are still planned, and the map shows that plainly: each block carries its real status, from planned to built.",
           ],
           points: ["36 blocks, each with its own written dossier", "Diagrams generated from code; the build fails if they drift", "A cost ledger and rate card so every AI call has a price"],
         },
