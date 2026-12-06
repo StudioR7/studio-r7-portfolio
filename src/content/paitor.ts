@@ -36,7 +36,7 @@ export const paitor: Project = {
     { value: "69", label: "research documents in the product library index" },
   ],
   honest:
-    "paitor.app is live in Thai, English and Chinese, and the pictures marked \"live\" below are taken from it. The design-kit screens are the approved design, drawn before the build, and are not live screens. PaiTor Pro is a pilot: business sign-up is switched off while a legal review is open, so the team sets up yards, and most dealer features are built but switched off. The page \"Since 18 November\" says which is which. Banner ads are built end to end but take no real payments; they are sold in person, by design. The listings on the site are examples, labelled as such, with AI-made photos. The Thai and Chinese text had an AI review and is waiting for a native read.",
+    "paitor.app is live in Thai, English and Chinese, and the pictures marked \"live\" below are taken from it. The design-kit screens are the approved design, drawn before the build, and are not live screens. PaiTor Pro is a pilot: business sign-up is switched off during the pilot, so the team sets up yards, and most dealer features are built but switched off. The page \"Since 18 November\" says which is which. Banner ads are built end to end but take no real payments; they are sold in person, by design. The listings on the site are examples, labelled as such, with AI-made photos. The Thai and Chinese text had an AI review and is waiting for a native read.",
   chapters: [
     {
       id: "idea",
@@ -250,7 +250,7 @@ export const paitor: Project = {
           title: "Built and in the code, switched off",
           intro: "Each of these has its own switch in the database, merged to the main code, and tested. None is open to the public. Read from the pull requests and the project's status file.",
           items: [
-            { title: "PaiTor Pro as a pilot", body: "Business accounts, stock, the car editor and import exist. Sign-up is off while a legal question is open, so the team loads each yard's stock sheet for it. Public yard pages are off too." },
+            { title: "PaiTor Pro as a pilot", body: "Business accounts, stock, the car editor and import exist. Sign-up is off during the pilot, so the team loads each yard's stock sheet for it. Public yard pages are off too." },
             { title: "A yard's colour, logo and card", body: "A yard picks a colour and uploads a logo. A moderator approves the logo before it shows anywhere. The card carries them among the cars, in the share pictures and on the window sticker." },
             { title: "Stock feed and enquiries for dealer sites", body: "A read-only key and a feed of a yard's cars, signed webhooks, and enquiries sent back as signed copies the owner can export." },
             { title: "Dealer rules that protect buyers", body: "A yard car can only go live with five required photo angles, and a seller can add proof photos for declarations such as flood or accident history." },
