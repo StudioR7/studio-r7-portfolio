@@ -40,6 +40,7 @@ export const apps: App[] = [
             type: "shot",
             image: "apps/invoice-home",
             frame: "browser",
+            live: "https://studior7.com/en/apps/invoice",
             title: "The first screen",
             body: [
               "One main button, one second choice, and a link to try it with sample data. The sample document on the right shows the result before any typing.",
@@ -142,7 +143,7 @@ export const apps: App[] = [
             frame: "phone",
             columns: 4,
             items: [
-              { image: "apps/invoice-home-phone", caption: "Start" },
+              { image: "apps/invoice-home-phone", caption: "Start", live: "https://studior7.com/en/apps/invoice" },
               { image: "apps/invoice-editor-phone", caption: "Edit" },
               { image: "apps/invoice-totals-phone", caption: "Totals" },
               { image: "apps/invoice-th-editor-phone", caption: "Thai" },
@@ -186,7 +187,7 @@ export const apps: App[] = [
             intro: "The card in the middle is always the real card. Tap any text on it to edit it in place.",
             frame: "browser",
             steps: [
-              { image: "apps/namecard-templates", title: "Pick a design", body: "Twelve layouts in six groups, including two made for Thai names first. The choice can change later without losing details." },
+              { image: "apps/namecard-templates", title: "Pick a design", body: "Twelve layouts in six groups, including two made for Thai names first. The choice can change later without losing details.", live: "https://studior7.com/en/apps/namecard" },
               { image: "apps/namecard-details", title: "Type the details", body: "Name, title, company, LINE ID, phone, email. The card updates as you type." },
               { image: "apps/namecard-style", title: "Set the style", body: "Colour themes, a custom accent with a live contrast check, fonts and card size." },
               { image: "apps/namecard-download", title: "Download", body: "A print PDF, front and back images, a share image, a mock-up and a contact card file." },
@@ -240,7 +241,7 @@ export const apps: App[] = [
             frame: "phone",
             columns: 4,
             items: [
-              { image: "apps/namecard-templates-phone", caption: "Template" },
+              { image: "apps/namecard-templates-phone", caption: "Template", live: "https://studior7.com/en/apps/namecard" },
               { image: "apps/namecard-details-phone", caption: "Details" },
               { image: "apps/namecard-style-phone", caption: "Style" },
               { image: "apps/namecard-download-phone", caption: "Download" },
@@ -367,7 +368,7 @@ export const apps: App[] = [
             intro: "Answers can be saved for later with a link back to the same step.",
             frame: "browser",
             steps: [
-              { image: "apps/quote-step-1", title: "What kind of site?", body: "Company site, shop or web app, how many pages, and whether it lists products or services." },
+              { image: "apps/quote-step-1", title: "What kind of site?", body: "Company site, shop or web app, how many pages, and whether it lists products or services.", live: "https://studior7.com/en/quote-engine" },
               { image: "apps/quote-step-2", title: "Who uses it?", body: "Who logs in and roughly how many people, which decides accounts and access." },
               { image: "apps/quote-step-3", title: "Integrations", body: "LINE, payments, CRM, database, an AI assistant or an existing system." },
               { image: "apps/quote-step-4", title: "Devices and timeline", body: "Where people use it and when it is needed." },
@@ -381,7 +382,7 @@ export const apps: App[] = [
             frame: "phone",
             columns: 2,
             items: [
-              { image: "apps/quote-step-1-phone", caption: "Step 1" },
+              { image: "apps/quote-step-1-phone", caption: "Step 1", live: "https://studior7.com/en/quote-engine" },
               { image: "apps/quote-step-6-phone", caption: "Step 6" },
             ],
           },
@@ -396,6 +397,7 @@ export const apps: App[] = [
             type: "shot",
             image: "apps/quote-hero",
             frame: "browser",
+            live: "https://studior7.com/en/quote-engine",
             title: "Sold as a module",
             body: ["The engine is built into custom websites. On a client's site it can show prices from their own rate card."],
           },
@@ -447,7 +449,7 @@ export const apps: App[] = [
             intro: "Shown on a phone, where most visitors meet it.",
             frame: "phone",
             steps: [
-              { image: "studio-r7/intake-1-phone", title: "What would you like to do?", body: "Three plain choices: a single fixed-price job, a care plan or the platform, or a build such as an industry pack. Not sure is a valid answer." },
+              { image: "studio-r7/intake-1-phone", title: "What would you like to do?", body: "Three plain choices: a single fixed-price job, a care plan or the platform, or a build such as an industry pack. Not sure is a valid answer.", live: "https://studior7.com/en/start" },
               { image: "studio-r7/intake-2-phone", title: "Which job would you like?", body: "Fixed, one-off prices are shown right on the options, so there is no surprise later." },
               { image: "studio-r7/intake-3-phone", title: "What is it for?", body: "One line is enough. The example text shows the level of detail that helps." },
               { image: "studio-r7/intake-4-phone", title: "How should we reach you?", body: "LINE, WhatsApp, Telegram or email. The form only asks for what is needed to reply." },
@@ -459,7 +461,7 @@ export const apps: App[] = [
             intro: "The brief sits beside a short reminder of what the studio builds, with the progress bar always visible.",
             frame: "browser",
             steps: [
-              { image: "studio-r7/intake-1", title: "Choose a path", body: "The first answer decides which questions follow." },
+              { image: "studio-r7/intake-1", title: "Choose a path", body: "The first answer decides which questions follow.", live: "https://studior7.com/en/start" },
               { image: "studio-r7/intake-2", title: "Choose a job", body: "Prices are part of the question." },
               { image: "studio-r7/intake-3", title: "Say what it is for", body: "Free text, kept short." },
               { image: "studio-r7/intake-4", title: "Choose a channel", body: "The studio replies where the visitor already is." },
@@ -606,6 +608,7 @@ export const apps: App[] = [
             type: "shot",
             image: "apps/queue-hero",
             frame: "browser",
+            live: "https://studior7.com/en/queue",
             title: "The product page",
             body: [
               "A dark page with one green line and one promise. The status is in the first badge a visitor reads: coming soon, not live yet.",

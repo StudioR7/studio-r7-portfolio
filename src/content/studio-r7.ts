@@ -48,6 +48,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-home",
           frame: "browser",
+          live: "https://studior7.com/en",
           title: "A home page that grows one step at a time",
           body: [
             "The first screen says what the studio sells in one line: a website, and everything it needs to grow. Beside it are real screenshots of sites the studio built, not mock-ups.",
@@ -59,6 +60,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-pricing",
           frame: "browser",
+          live: "https://studior7.com/en/pricing",
           title: "Every price, shown before you decide",
           body: [
             "Pick a step or a bundle and see its three packages, each with VAT included and the price without VAT beside it. A website is paid once; a care plan is optional and comes later, only if the client wants it.",
@@ -69,6 +71,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-personal-brand",
           frame: "browser",
+          live: "https://studior7.com/en/personal-brand",
           title: "One offer, packaged: Personal Brand",
           body: [
             "For founders and consultants who sell on their own name: a brand, a website with its own private admin, the chat channels and a simple sales process, built once.",
@@ -79,6 +82,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/industry-spa-en",
           frame: "browser",
+          live: "https://studior7.com/en/industries/spa-wellness",
           title: "Pages per industry",
           body: [
             "Spa and wellness, professional firms, and home improvement and energy each have their own page: the problems that trade knows, what the customer sees, and packages named for that trade.",
@@ -89,6 +93,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/site-upright",
           frame: "browser",
+          live: "https://uprightthailand.com/",
           title: "A client site the studio built and runs",
           body: [
             "Upright Thailand helps foreign founders set up a company in Thailand, and leads with what it refuses to do: no nominee shareholders. A short set of questions shows a founder's route on screen before anyone asks for their details.",
@@ -102,10 +107,10 @@ export const studioR7: Project = {
           frame: "phone",
           columns: 4,
           items: [
-            { image: "studio-r7/live-home-phone", caption: "Home, English" },
-            { image: "studio-r7/live-home-th-phone", caption: "Home, Thai" },
+            { image: "studio-r7/live-home-phone", caption: "Home, English", live: "https://studior7.com/en" },
+            { image: "studio-r7/live-home-th-phone", caption: "Home, Thai", live: "https://studior7.com/th" },
             { image: "studio-r7/live-pricing-phone", caption: "Pricing" },
-            { image: "studio-r7/live-demos-phone", caption: "Live chat demos" },
+            { image: "studio-r7/live-demos-phone", caption: "Live chat demos", live: "https://studior7.com/en/demos" },
           ],
         },
       ],
@@ -121,6 +126,7 @@ export const studioR7: Project = {
           video: "studio-r7/flow-scroll-en",
           poster: "studio-r7/flow-scroll-en-poster",
           frame: "browser",
+          live: "https://studior7.com/en/flow",
           title: "Scrolled once, top to bottom",
           body: [
             "A real screen recording of studior7.com/en/flow with motion on. The heading arrives, chapters split and slide as they reach the screen, the channels run as a sideways river, the module library shuffles and turns its cards.",
@@ -136,6 +142,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/flow-desktop-en",
           frame: "browser",
+          live: "https://studior7.com/en/flow",
           title: "The same page, at rest",
           body: [
             "With the site's Animations switch off, or the device set to reduce motion, every motion settles into its resting state and the page reads as a calm, complete document. Nothing is hidden behind an animation.",
@@ -149,9 +156,9 @@ export const studioR7: Project = {
           frame: "phone",
           columns: 3,
           items: [
-            { image: "studio-r7/flow-phone-en", caption: "English" },
-            { image: "studio-r7/flow-phone-th", caption: "Thai" },
-            { image: "studio-r7/flow-hero-phone-th", caption: "The Thai heading, first screen" },
+            { image: "studio-r7/flow-phone-en", caption: "English", live: "https://studior7.com/en/flow" },
+            { image: "studio-r7/flow-phone-th", caption: "Thai", live: "https://studior7.com/th/flow" },
+            { image: "studio-r7/flow-hero-phone-th", caption: "The Thai heading, first screen", live: "https://studior7.com/th/flow" },
           ],
         },
         {
@@ -159,6 +166,7 @@ export const studioR7: Project = {
           video: "studio-r7/flow-scroll-phone-th",
           poster: "studio-r7/flow-scroll-phone-th-poster",
           frame: "phone",
+          live: "https://studior7.com/th/flow",
           title: "The Thai page, scrolled on a phone",
           body: [
             "A phone is not a squeezed desktop: chapters stack into one column, the device chapter shows the Thai site on a laptop and two phones, and the main action stays within thumb reach at the bottom.",
@@ -193,6 +201,7 @@ export const studioR7: Project = {
           steps: [
             {
               image: "studio-r7/intake-1-phone",
+              live: "https://studior7.com/en/start",
               title: "What would you like to do?",
               body: "Three plain choices: a single fixed-price job, a care plan or the platform, or a build such as an industry pack. Not sure is a valid answer.",
             },
@@ -235,6 +244,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-invoice",
           frame: "browser",
+          live: "https://studior7.com/en/apps/invoice",
           title: "Invoice Maker",
           body: [
             "Quotations, invoices and receipts that look the way a Thai accountant expects: the amount in baht written out in words, VAT and withholding tax worked out, and a PromptPay QR with the amount filled in.",
@@ -254,6 +264,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-namecard",
           frame: "browser",
+          live: "https://studior7.com/en/apps/namecard",
           title: "Namecard Maker",
           body: [
             "Pick a design, type your details, and download a print-ready business card with bleed, plus a picture for LINE. The back of the card carries a QR code that adds the contact to a phone.",
@@ -281,6 +292,7 @@ export const studioR7: Project = {
           type: "shot",
           image: "studio-r7/live-demos",
           frame: "browser",
+          live: "https://studior7.com/en/demos",
           title: "One spa, one Saturday, in chat",
           body: [
             "A made-up spa runs its Saturday through LINE, WhatsApp and Telegram. The chat screens are real; the spa and its guests are fictional, and the page says so in its first lines.",
