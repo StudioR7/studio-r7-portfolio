@@ -48,6 +48,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-home",
           frame: "browser",
+          live: "https://paitor.app/en",
           title: "A listing buyers trust, professional from the first post",
           body: [
             "The live home page shows the result before it explains the tool: a real-looking listing on a phone, with the price on a plate, the declarations in green, and the share images beside it.",
@@ -68,6 +69,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-cars-phone",
           frame: "phone",
+          live: "https://paitor.app/en/cars",
           title: "Cars near you, without tracking you",
           body: [
             "A \"Where?\" box takes a postcode or district, or one tap on Near me, and lists the nearest cars first within 5, 10, 25 or 50 km. The location is used for that one search and never saved or logged, and the page says so.",
@@ -119,6 +121,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-dealers",
           frame: "browser",
+          live: "https://paitor.app/en/dealers",
           title: "A front door for dealers",
           body: [
             "A live page for car yards, dealerships and car brands: what PaiTor does for them, founding terms for early listers, and a short form to start. Every car can be listed free until 1 April 2027.",
@@ -204,6 +207,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-dealers-problem",
           frame: "browser",
+          live: "https://paitor.app/en/dealers",
           title: "The dealers page, pain first",
           body: [
             "The page opens on what is hard for a car yard: fewer buyers, each one has to find the yard, trust it and get an answer the same day. The figures are quoted from a Krungthai COMPASS report as reported by Thairath on 9 March 2026, and the page links to it.",
@@ -213,6 +217,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-car-costs",
           frame: "browser",
+          live: "https://paitor.app/en/cars/2020-honda-civic-bangkok-8c7k7v",
           title: "What a car costs to run",
           body: [
             "Taken from a car page on the live site. This car is an example listing: it is not for sale, and its photos are made with AI. The page says so in a box beside the price.",
@@ -223,6 +228,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-buy-safely",
           frame: "browser",
+          live: "https://paitor.app/en/buy-safely",
           title: "Check before you buy",
           body: [
             "The three phone numbers a buyer may need come first. Each one carries a source number that points to the official page.",
@@ -232,6 +238,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-dealers-card",
           frame: "browser",
+          live: "https://paitor.app/en/dealers",
           title: "The yard card, still being developed",
           body: [
             "A card that sits among the cars and turns, on scroll, to the yard's own logo, colours, name and phone. It is on the live dealers page and marked \"being developed right now\". Real yards cannot use it yet.",
@@ -242,6 +249,7 @@ export const paitor: Project = {
           type: "shot",
           image: "paitor/live-dealers-phone",
           frame: "phone",
+          live: "https://paitor.app/en/dealers",
           title: "The dealers page on a phone",
           body: ["The same page at phone size, with its example yard marked \"Example, AI image\"."],
         },

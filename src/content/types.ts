@@ -10,6 +10,8 @@ export type Block =
       title: string;
       body: string[];
       points?: string[];
+      /** Full https address of the public page this screen shows. */
+      live?: string;
     }
   | {
       /** A short silent screen recording that loops, with its written explanation. */
@@ -22,6 +24,8 @@ export type Block =
       title: string;
       body: string[];
       points?: string[];
+      /** Full https address of the public page this screen shows. */
+      live?: string;
     }
   | {
       /** A numbered sequence of screens: one flow, step by step. */
@@ -29,7 +33,7 @@ export type Block =
       title: string;
       intro: string;
       frame: Frame;
-      steps: { image: string; title: string; body: string }[];
+      steps: { image: string; title: string; body: string; live?: string }[];
     }
   | {
       type: "gallery";
@@ -37,7 +41,7 @@ export type Block =
       intro?: string;
       frame: Frame;
       columns: 2 | 3 | 4;
-      items: { image: string; caption: string }[];
+      items: { image: string; caption: string; live?: string }[];
     }
   | {
       /** A drawn process: who does what, in order. */

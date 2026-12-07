@@ -34,7 +34,7 @@ function BlockView({ block }: { block: Block }) {
       if (block.frame === "phone") {
         return (
           <figure className="grid items-center gap-8 sm:grid-cols-[272px_1fr]">
-            <Shot src={block.image} alt={block.title} frame="phone" />
+            <Shot src={block.image} alt={block.title} frame="phone" live={block.live} />
             <figcaption>
               <Explanation title={block.title} body={block.body} points={block.points} />
             </figcaption>
@@ -46,7 +46,7 @@ function BlockView({ block }: { block: Block }) {
           <figcaption className="mb-6 max-w-2xl">
             <Explanation title={block.title} body={block.body} points={block.points} />
           </figcaption>
-          <Shot src={block.image} alt={block.title} frame={block.frame} />
+          <Shot src={block.image} alt={block.title} frame={block.frame} live={block.live} />
         </figure>
       );
     }
@@ -56,7 +56,7 @@ function BlockView({ block }: { block: Block }) {
       if (block.frame === "phone") {
         return (
           <figure className="grid items-center gap-8 sm:grid-cols-[272px_1fr]">
-            <Shot src={block.poster} video={block.video} alt={label} frame="phone" />
+            <Shot src={block.poster} video={block.video} alt={label} frame="phone" live={block.live} />
             <figcaption>
               <Explanation title={block.title} body={block.body} points={block.points} />
             </figcaption>
@@ -68,7 +68,7 @@ function BlockView({ block }: { block: Block }) {
           <figcaption className="mb-6 max-w-2xl">
             <Explanation title={block.title} body={block.body} points={block.points} />
           </figcaption>
-          <Shot src={block.poster} video={block.video} alt={label} frame={block.frame} />
+          <Shot src={block.poster} video={block.video} alt={label} frame={block.frame} live={block.live} />
         </figure>
       );
     }
@@ -87,7 +87,7 @@ function BlockView({ block }: { block: Block }) {
                   </span>
                   Step {index + 1} of {block.steps.length}
                 </p>
-                <Shot src={step.image} alt={step.title} frame={block.frame} />
+                <Shot src={step.image} alt={step.title} frame={block.frame} live={step.live} />
                 <h4 className="mt-4 text-lg font-bold leading-snug">{step.title}</h4>
                 <p className="mt-1.5 text-[16px] text-muted">{step.body}</p>
               </li>
@@ -105,7 +105,7 @@ function BlockView({ block }: { block: Block }) {
             {block.items.map((item) => (
               <li key={item.image}>
                 <figure>
-                  <Shot src={item.image} alt={item.caption} frame={block.frame} />
+                  <Shot src={item.image} alt={item.caption} frame={block.frame} live={item.live} />
                   <figcaption className="mt-3 text-center text-[15px] font-medium text-muted">{item.caption}</figcaption>
                 </figure>
               </li>

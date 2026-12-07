@@ -48,6 +48,7 @@ export const deeWanNee: Project = {
           type: "shot",
           image: "dee-wan-nee/live-home",
           frame: "browser",
+          live: "https://www.deewannee.com/en",
           title: "A home page with a face",
           body: [
             "Moo, the food-finder pig, holds the app and winks. The promise is three short lines, and the main button adds Dee Wan Nee as a friend in LINE. There is nothing to install.",
@@ -60,9 +61,9 @@ export const deeWanNee: Project = {
           frame: "phone",
           columns: 3,
           items: [
-            { image: "dee-wan-nee/live-home-phone", caption: "Home on a phone, Thai" },
-            { image: "dee-wan-nee/live-restaurant-phone", caption: "The example restaurant page" },
-            { image: "dee-wan-nee/live-palate-phone", caption: "The example chef profile" },
+            { image: "dee-wan-nee/live-home-phone", caption: "Home on a phone, Thai", live: "https://www.deewannee.com/th" },
+            { image: "dee-wan-nee/live-restaurant-phone", caption: "The example restaurant page", live: "https://www.deewannee.com/en/restaurants/example" },
+            { image: "dee-wan-nee/live-palate-phone", caption: "The example chef profile", live: "https://www.deewannee.com/en/palate/example" },
           ],
         },
       ],
@@ -115,6 +116,7 @@ export const deeWanNee: Project = {
           type: "shot",
           image: "dee-wan-nee/live-value",
           frame: "browser",
+          live: "https://www.deewannee.com/en/for-restaurants/value",
           title: "What a deal leaves a restaurant",
           body: [
             "A public page that works through three examples with the real fee: a quiet-hours deal, a busy-hours package for four and a set lunch for two. Every line from the guest's bill to what the restaurant keeps is shown, and the page says the numbers are estimates, not a promise of profit.",
@@ -125,6 +127,7 @@ export const deeWanNee: Project = {
           type: "shot",
           image: "dee-wan-nee/live-restaurant",
           frame: "browser",
+          live: "https://www.deewannee.com/en/restaurants/example",
           title: "What guests see",
           body: [
             "A restaurant page with photos, the kitchen's story, today's deals, opening hours, the nearest station and a map. This one is an example, and the purple box at the top says so in plain words.",
@@ -145,6 +148,7 @@ export const deeWanNee: Project = {
           type: "shot",
           image: "dee-wan-nee/live-palate",
           frame: "browser",
+          live: "https://www.deewannee.com/en/palate/example",
           title: "Palate: profiles for the people who cook",
           body: [
             "Chefs and sommeliers get a career page: where they have worked, what they are known for, a portfolio of plates. Each entry is confirmed by the restaurant, so the page means something.",
